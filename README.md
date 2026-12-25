@@ -1,5 +1,5 @@
 # StaticRust
-<a href="preview.mp4"><img src="logo.png" alt="StaticRust" width="160"></a>
+<a href="preview.gif"><img src="logo.png" alt="StaticRust" width="160"></a>
 
 [Watch the preview](preview.gif)
 
