@@ -1,6 +1,4 @@
 # StaticRust
-<<<<<<< HEAD
-
 <a href="preview.mp4"><img src="logo.png" alt="StaticRust" width="160"></a>
 
 [Watch the preview](preview.mp4)
@@ -188,4 +186,3 @@ StaticRust/
 MIT. See [LICENSE](LICENSE).
 =======
 A PE inspection tool written in Rust for analyzing Windows .exe/.dll/.sys/.ocx.
->>>>>>> e5dd39f66fc07685d9a34fc00588a0eef6b2ae2fa6c33057c61a3ccba0d67aa5
