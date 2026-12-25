@@ -179,7 +179,7 @@ StaticRust/
 └── LICENSE
 ```
 
-`samples/` is a drop folder for files you build yourself. Tests do not read it. Do not commit malware, or a binary you cannot redistribute. See [samples/README.md](samples/README.md).
+`samples/` is a drop folder for files you build yourself. But I droped 1 anyways, Read it, then compile it if u want to test the tool. Do not commit malware, or a binary you cannot redistribute.
 
 ## License
 
