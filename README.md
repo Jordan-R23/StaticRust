@@ -1,7 +1,7 @@
 # StaticRust
 <a href="preview.mp4"><img src="logo.png" alt="StaticRust" width="160"></a>
 
-[Watch the preview](preview.mp4)
+[Watch the preview](preview.gif)
 
 Drop a Windows binary on it and read the file. Headers, sections, imports, strings, a registry path, a packer name painted on a section. The sample stays on disk. StaticRust only reads bytes.
 
